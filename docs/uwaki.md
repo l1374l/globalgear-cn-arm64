@@ -1,20 +1,20 @@
-# 花心女友
+# 我的女朋友不可能会花心
 
-[← 全部游戏](../README.md)　·　[下载 1.11.0 版 APK · 109.7 MiB](https://github.com/l1374l/globalgear-cn-arm64/releases/download/v1.0.0/uwaki-1.11.0-arm64.apk)
+[← 全部游戏](../README.md)　·　[下载 1.11.0 版 APK · 109.7 MiB](https://github.com/l1374l/globalgear-cn-arm64/releases/latest/download/uwaki-1.11.0-arm64.apk)　·　[Google Play 原版《僕の彼女は浮気なんかしない》](https://play.google.com/store/apps/details?id=air.jp.globalgear.sitenai)
 
-## 更新后能接着玩吗？
+## 序章与路线地图
 
-从同签名的 1.11.0 中文剧情版直接更新后，在标题画面点 **继续游戏**，实测能回到原先的对白。其他来源的安装包可能使用不同签名，更新前请先备份存档。
-
-## 读档前后对照
-
-在旧版中选择一个分支后，亲密度从 50% 升到了 60%。下图左侧是更新前的存档，右侧是更新后重新读档的画面。两张图中的对白相同，顶部心形图标仍显示 **60%**。
+点 **从头开始**，轻触画面读完引言，进入序章。对白框右下角出现三角形时，点一下就能继续。画面上方的心形显示亲密度，开场时为 **50%**。
 
 <p align="center">
-  <a href="images/uwaki-before.png"><img src="images/uwaki-before.png" alt="更新前的同一段对白，顶部亲密度为 60%" width="45%"></a>
-  <a href="images/uwaki-resume.png"><img src="images/uwaki-resume.png" alt="更新后读档，亲密度仍为 60%，菜单和路线地图已改为中文" width="45%"></a>
+  <a href="images/uwaki-before.png"><img src="images/uwaki-before.png" alt="序章的第一句对白，上方显示亲密度，右侧是路线地图按钮" width="45%"></a>
+  <a href="images/uwaki-resume.png"><img src="images/uwaki-resume.png" alt="路线地图的图标说明，列出当前位置、亲密度变动点、分支点和结局等标记" width="45%"></a>
 </p>
 
-这次补入了 95 张中文图片，并改了 12 处图形文字。对照画面顶部的「菜单」和右侧的「证物」「路线地图」，可以看到这几处按钮的变化。
+点对白框右上方的 **路线地图**，可以查看走过的路线。粉色图钉标出当前位置，心形标出亲密度可能变化的节点。点地图右下方的 **说明**，就能看到右图的完整图例。
+
+## 汉化范围
+
+补入了 95 张中文图片，修改了 12 处图形文字，包括「菜单」「证物」和「路线地图」。
 
 应用包名为 `air.jp.globalgear.sitenai`。

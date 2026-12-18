@@ -1,10 +1,6 @@
 # 搭讪高手
 
-[← 全部游戏](../README.md)　·　[下载 2.1.0 版 APK · 123.3 MiB](https://github.com/l1374l/globalgear-cn-arm64/releases/download/v1.0.0/nanp-2.1.0-arm64.apk)
-
-## 旧版存档能带过来吗？
-
-旧汉化版的包名以 `.mt` 结尾，本版的包名为 `air.jp.globalgear.nanp`。两版可以同时安装，旧进度不会自动转入本版。想继续旧存档，请保留旧版。
+[← 全部游戏](../README.md)　·　[下载 2.1.0 版 APK · 123.3 MiB](https://github.com/l1374l/globalgear-cn-arm64/releases/latest/download/nanp-2.1.0-arm64.apk)　·　[Google Play 原版《ナンパッション》](https://play.google.com/store/apps/details?id=air.jp.globalgear.nanp)
 
 ## 第一关「车站附近」
 
@@ -33,3 +29,5 @@
 ## 汉化范围
 
 从 1.0.1 汉化版移植到 2.1.0，保留了标题画面的汉化组署名。修正了第 8 关标题、「重播」按钮和部分对白，补齐了 21 个缺字。已核对 14 关的 397 个选择项和 256 条结局记录，实际游玩测试覆盖到第二关开场。
+
+应用包名为 `air.jp.globalgear.nanp`。

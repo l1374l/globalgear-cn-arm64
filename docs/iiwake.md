@@ -1,10 +1,10 @@
-# 分手回避
+# 失恋回避
 
-[← 全部游戏](../README.md)　·　[下载 2.7.0 版 APK · 119.2 MiB](https://github.com/l1374l/globalgear-cn-arm64/releases/download/v1.0.0/iiwake-2.7.0-arm64.apk)
+[← 全部游戏](../README.md)　·　[下载 2.7.0 版 APK · 119.2 MiB](https://github.com/l1374l/globalgear-cn-arm64/releases/latest/download/iiwake-2.7.0-arm64.apk)　·　[Google Play 原版《フラれ回避》](https://play.google.com/store/apps/details?id=air.jp.globalgear.iiwake)
 
-## 为什么标题写着「失恋回避」？
+## 第一关「牙刷」
 
-「失恋回避」是旧汉化版沿用的标题，安装后手机上显示的名称是「分手回避」。点 **START**，进入第一关「牙刷」，再点右下角的三角按钮阅读剧情。
+在标题画面点 **START**，进入第一关「牙刷」，再点右下角的三角按钮阅读剧情。
 
 <p align="center">
   <a href="images/iiwake-stage.png"><img src="images/iiwake-stage.png" alt="第一关「牙刷」的关卡选择画面，右下角有三角按钮" width="45%"></a>
